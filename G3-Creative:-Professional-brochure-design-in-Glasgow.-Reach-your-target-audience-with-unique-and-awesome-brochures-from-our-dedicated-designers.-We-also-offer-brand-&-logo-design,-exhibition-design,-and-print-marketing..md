@@ -4,6 +4,6 @@ Our creative team of thinkers and do-ers designers take pride in our expertise i
 
 In addition, we won the pitch to supply one of the world’s leading suppliers of specialist offshore engineering cabins, OEG Offshore, with graphic design, logo design, exhibition design, and advertising services. This is just a couple of  example of how our forward-thinking designers focus on delivering fresh, innovative and effective advertising and graphic design solutions that meet our clients’ unique needs and goals.
 
-[Logo Design](https://www.g3creative.co.uk/branding-and-logo-design) / [Brochure Design](https://www.g3creative.co.uk/print-design-glasgow)
+[Logo Design](https://www.g3creative.co.uk/branding-and-logo-design) / [Brochure Design](https://www.g3creative.co.uk/print-design-glasgow) / [Exhibition Design](https://www.g3creative.co.uk/exhibition-design-and-signage)
 
 Contact us today for a free design for print quote.
